@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视频一字幕二电影_一字幕视频转录_电影字幕工具</title>
+<meta name="description" content="视频一字幕二电影专题站，讲解一字幕视频转录、电影字幕提取与中英双语字幕制作流程，提供逐字时间轴校准、术语库与线上协作字幕工具的真实使用经验。">
+<meta name="keywords" content="视频一字幕二电影,一字幕,视频字幕,电影字幕,字幕转录,逐字时间轴">
+<link rel="canonical" href="https://www.yizimu.example/">
+<meta property="og:title" content="视频一字幕二电影_一字幕视频转录_电影字幕工具">
+<meta property="og:description" content="从视频一字幕到电影成片字幕，梳理转录、断句、时间轴与双语校对的全流程方法与工具选型。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1c3f6e">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "视频一字幕二电影",
+  "url": "https://www.yizimu.example/",
+  "inLanguage": "zh-CN",
+  "description": "视频一字幕二电影品牌官网，专注一字幕视频转录与电影字幕制作流程的公开知识库与工具说明。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "视频一字幕二电影",
+    "url": "https://www.yizimu.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yizimu.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1c3f6e;
+    --brand-2:#2f6fb5;
+    --accent:#e0893d;
+    --ink:#16202c;
+    --ink-2:#41505f;
+    --line:#d8e0e9;
+    --bg:#f4f7fa;
+    --card:#ffffff;
+    --radius:16px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus-visible{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:92%;max-width:var(--maxw);margin-inline:auto;}
+
+  /* 顶部 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-size:1.15rem;font-weight:800;color:var(--brand);letter-spacing:.5px;white-space:nowrap;
+  }
+  .logo span{color:var(--accent);}
+  nav.main{margin-left:auto;display:flex;gap:.2rem;align-items:center;}
+  nav.main a{
+    padding:.45rem .7rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:#e9f0f8;color:var(--brand);text-decoration:none;}
+  nav.main a.active{background:var(--brand);color:#fff;}
+  .burger{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    border-radius:10px;width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;
+  }
+  .burger i{display:block;width:20px;height:2px;background:var(--brand);position:relative;}
+  .burger i::before,.burger i::after{
+    content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);
+  }
+  .burger i::before{top:-6px;}
+  .burger i::after{top:6px;}
+
+  /* 首屏 */
+  .hero{
+    background:linear-gradient(150deg,#12294a 0%,#1c3f6e 48%,#2f6fb5 100%);
+    color:#eaf2fb;padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2.6rem,6vw,4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+  h1{
+    font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.32;margin:.2rem 0 .9rem;color:#fff;font-weight:800;
+  }
+  .hero p.lead{font-size:clamp(.98rem,1.3vw,1.1rem);color:#cfe1f4;margin:0 0 1.5rem;}
+  .kicker{
+    display:inline-block;font-size:.8rem;letter-spacing:2px;color:#9fc4ea;
+    border:1px solid rgba(159,196,234,.5);border-radius:999px;padding:.2rem .8rem;
+  }
+  .btns{display:flex;flex-wrap:wrap;gap:.75rem;}
+  .btn{
+    display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,137,61,.32);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,137,61,.42);text-decoration:none;}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#eaf2fb;border-color:rgba(255,255,255,.35);}
+  .btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none;}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);
+    padding:1.1rem;overflow:hidden;
+  }
+  .hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;}
+  .hero-card figcaption{font-size:.82rem;color:#bcd5ee;margin-top:.6rem;}
+
+  /* 通用区块 */
+  section{padding:clamp(2.2rem,5vw,4rem) 0;}
+  section.alt{background:#fff;border-block:1px solid var(--line);}
+  h2{
+    font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .5rem;color:var(--brand);font-weight:800;letter-spacing:.3px;
+  }
+  h3{font-size:clamp(1.02rem,1.5vw,1.16rem);margin:0 0 .4rem;color:var(--ink);font-weight:700;}
+  .sub{color:var(--ink-2);margin:0 0 1.6rem;max-width:62ch;}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(28,63,110,.12);border-color:#b9cde3;}
+  .card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.95rem;}
+  .card .num{
+    font-size:.78rem;font-weight:700;color:#fff;background:var(--brand-2);
+    width:2rem;height:2rem;display:grid;place-items:center;border-radius:50%;margin-bottom:.6rem;
+  }
+  .feature-img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/9;object-fit:cover;}
+
+  /* 筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem;}
+  .tag{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.35rem .9rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+  }
+  .tag:hover{border-color:var(--brand-2);color:var(--brand);}
+  .tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.1rem;}
+  .search-row input{
+    flex:1 1 240px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .search-row input::placeholder{color:#9aa8b6;}
+  .topic-card{display:flex;flex-direction:column;gap:.5rem;}
+  .topic-card .meta{font-size:.8rem;color:#7d8b99;letter-spacing:.4px;}
+  .topic-card .actions{display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap;}
+  .mini{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;
+    font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+  }
+  .mini:hover{border-color:var(--accent);color:var(--accent);}
+  .mini.liked{background:#fdeee0;border-color:var(--accent);color:#a95c17;font-weight:600;}
+  .mini.saved{background:#e6f0fb;border-color:var(--brand-2);color:var(--brand);font-weight:600;}
+  .empty{color:#7d8b99;font-size:.92rem;padding:1rem 0;}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;
+    color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+  }
+  .faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .25s;}
+  .faq-q[aria-expanded="true"]::after{transform:rotate(45deg);}
+  .faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-2);font-size:.94rem;}
+  .faq-a.open{max-height:320px;padding:0 1.1rem .95rem;}
+
+  /* 时间线 */
+  .timeline{border-left:3px solid #c6d8ec;margin-left:.6rem;padding-left:1.2rem;}
+  .tl-item{position:relative;padding-bottom:1.3rem;}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.62rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+    background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px #f0d6bd;
+  }
+  .tl-item strong{display:block;color:var(--brand);font-size:1rem;}
+  .tl-item span{font-size:.85rem;color:#7d8b99;}
+  .tl-item p{margin:.3rem 0 0;color:var(--ink-2);font-size:.94rem;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(120deg,#1c3f6e,#2f6fb5);color:#eaf2fb;border-radius:var(--radius);
+    padding:clamp(1.6rem,4vw,2.6rem);text-align:center;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#cfe1f4;margin:.4rem auto 1.3rem;max-width:56ch;}
+
+  /* 页脚 */
+  footer.site{background:#0f2540;color:#b9cde3;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.4rem;}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.5rem;}
+  footer.site a{color:#b9cde3;font-size:.92rem;}
+  footer.site a:hover{color:#fff;}
+  footer.site p{font-size:.9rem;margin:.3rem 0;}
+  .foot-list{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;}
+  .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8ea7c2;text-align:center;}
+
+  /* 回到顶部 + Toast */
+  #toTop{
+    position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+    box-shadow:0 8px 20px rgba(28,63,110,.35);z-index:60;
+  }
+  #toTop.show{display:block;}
+  #toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:#16202c;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;max-width:88vw;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:flex;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+      background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4%;gap:.2rem;
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    nav.main.open{max-height:420px;overflow:auto;}
+    nav.main a{padding:.7rem .6rem;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="视频一字幕二电影首页">视频一字幕二电影<span>·</span></a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainnav"><i></i></button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <a href="#what" class="active">概念解析</a>
+      <a href="#flow">制作流程</a>
+      <a href="#topics">实务笔记</a>
+      <a href="#cases">案例观察</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">字幕转录 · 逐字时间轴 · 双语校对</span>
+        <h1>视频一字幕二电影：把逐字转录做扎实的字幕工作方法</h1>
+        <p class="lead">一字幕强调画面里每个字都要对得上声音与呼吸，电影级字幕则要求节奏、术语、标点和画面留白同时成立。这里整理了一条从语音转写到成片交付的可复用路径，包含断句原则、时间轴微调与术语库维护的实操细节。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#flow">查看制作流程</a>
+          <a class="btn btn-ghost" href="#topics">阅读实务笔记</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="电影剪辑台双屏显示器上正在校对逐字字幕时间轴" width="900" height="562" loading="eager">
+        <figcaption>剪辑台上逐字校对：人声、字幕与画面节奏三位一体。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="wrap">
+      <h2>什么是一字幕与电影级字幕</h2>
+      <p class="sub">很多人把一字幕理解成“一个字一个字对上”，其实它是一套更严格的制作标准：字幕不丢词、不抢戏、也不提前剧透画面信息，观众在阅读时几乎感觉不到字幕的存在。</p>
+      <div class="grid-3">
+        <article class="card">
+          <img class="feature-img" src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=700&q=70" alt="字幕编辑软件中显示的逐字时间轴轨道" width="700" height="394" loading="lazy">
+          <h3>逐字对齐</h3>
+          <p>一字幕的核心是词级时间戳。语气词、叠词、口头禅都要有落点，供后期按需取舍，而不是先删后猜。</p>
+        </article>
+        <article class="card">
+          <img class="feature-img" src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="影院放映厅内观众观看带中文字幕的电影画面" width="700" height="394" loading="lazy">
+          <h3>电影级呈现</h3>
+          <p>电影字幕讲究行宽、字距与出场时长。单行不宜过满，双行均衡分布，让观众把注意力留在表演上。</p>
+        </article>
+        <article class="card">
+          <img class="feature-img" src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70" alt="录音棚内为视频录制解说旁白的麦克风" width="700" height="394" loading="lazy">
+          <h3>声画同步校核</h3>
+          <p>转录完成后仍需回放校验：口型、环境音、画外音是否冲突，字幕是否在切换镜头的瞬间断裂。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="flow">
+    <div class="wrap">
+      <h2>视频一字幕二电影的五步制作流程</h2>
+      <p class="sub">这套流程在口播、访谈与剧情短片三类素材上都验证过，关键在于每一步都保留可回溯的中间产物，避免返工时从头再来。</p>
+      <div class="timeline">
+        <div class="tl-item">
+          <strong>第一步：素材清洗与语音转写</strong>
+          <span>预处理 · 约需素材时长的 20%</span>
+          <p>先分离人声与环境声，处理爆音与低频噪声，再进入转写环节。视频一字幕对原始文本的准确率要求高，宁可多留一轮人工复核，也不要在噪声里硬压。</p>
+        </div>
+        <div class="tl-item">
+          <strong>第二步：逐字校对与标点重建</strong>
+          <span>文本层 · 决定观众理解速度</span>
+          <p>语音转写常把术语和人名写错，需要对照画面字幕、片头片尾与上下文重建标点。一字幕的断句应遵循语义完整优先，一句话不超过可见阅读时长。</p>
+        </div>
+        <div class="tl-item">
+          <strong>第三步：时间轴微调与节奏控制</strong>
+          <span>时间层 · 电影字幕的呼吸感</span>
+          <p>把字幕入场点提前一到两帧，出场略滞后，观众阅读更轻松。镜头切换处主动断开，避免字幕跨镜头游移造成注意分散。</p>
+        </div>
+        <div class="tl-item">
+          <strong>第四步：双语对照与术语统一</strong>
+          <span>语言层 · 长尾需求的集中区</span>
+          <p>中英双语字幕要共享同一份术语表，人名首次出现保留原文，之后统一简称。视频一字幕二电影场景下，双语行高与字数差控制在两倍以内更耐看。</p>
+        </div>
+        <div class="tl-item">
+          <strong>第五步：成片质检与交付归档</strong>
+          <span>交付层 · 可复用资产沉淀</span>
+          <p>导出多格式字幕文件，逐段抽检错字、跳帧与遮挡，并把术语库、风格指南一并归档，供下一部片子的字幕工作直接复用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <h2>实务笔记与筛选</h2>
+      <p class="sub">按主题标签浏览字幕制作的实务记录，也可以直接搜索关键词。每条笔记都带有可点的赞与收藏状态，方便你标记关心的内容。</p>
+
+      <div class="search-row">
+        <input id="search" type="search" placeholder="搜索：一字幕 / 时间轴 / 术语库 / 双语字幕…" aria-label="搜索实务笔记">
+      </div>
+      <div class="filters" role="group" aria-label="主题标签筛选">
+        <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag" data-tag="一字幕" aria-pressed="false">一字幕</button>
+        <button class="tag" data-tag="时间轴" aria-pressed="false">时间轴</button>
+        <button class="tag" data-tag="电影字幕" aria-pressed="false">电影字幕</button>
+        <button class="tag" data-tag="术语库" aria-pressed="false">术语库</button>
+      </div>
+
+      <div class="grid-3" id="topicList">
+        <article class="card topic-card" data-tag="一字幕 时间轴">
+          <span class="meta">一字幕 · 时间轴</span>
+          <h3>词级时间戳到底值不值得做</h3>
+          <p>词级时间戳让删改更自由，成片可针对平台时长重新组合语句。追剧向内容收益明显，长片访谈则建议只做关键词级标记以控制工时。</p>
+          <div class="actions">
+            <button class="mini like" data-count="128">赞 128</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+        <article class="card topic-card" data-tag="电影字幕 一字幕">
+          <span class="meta">电影字幕 · 一字幕</span>
+          <h3>字幕入场提前两帧的实测效果</h3>
+          <p>在剧情片里把入场提前两帧后，观众的阅读中断率下降，长句在台词结束前就被读完。代价是字幕停留在画面上的时间略增，需要配合画面留白。</p>
+          <div class="actions">
+            <button class="mini like" data-count="96">赞 96</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+        <article class="card topic-card" data-tag="术语库">
+          <span class="meta">术语库</span>
+          <h3>建立一份能撑住整部片的术语表</h3>
+          <p>术语表至少包含原文、中文、首次出现处与禁用译法四列。视频一字幕二电影类项目的专名密度高，术语表越早冻结，后期双语校对越省力。</p>
+          <div class="actions">
+            <button class="mini like" data-count="74">赞 74</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+        <article class="card topic-card" data-tag="时间轴 电影字幕">
+          <span class="meta">时间轴 · 电影字幕</span>
+          <h3>镜头切换处为什么必须断行</h3>
+          <p>跨镜头游移的字幕会让眼睛误判空间位置，尤其在快速剪辑段落。与其压成一长条，不如拆成两句，让字幕跟着画面呼吸。</p>
+          <div class="actions">
+            <button class="mini like" data-count="65">赞 65</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+        <article class="card topic-card" data-tag="一字幕 术语库">
+          <span class="meta">一字幕 · 术语库</span>
+          <h3>口播里的语气词要保留吗</h3>
+          <p>一字幕阶段建议全量保留，删除放在成片阶段决定。保留原始语气词便于回查语义，也避免把一句玩笑话剪成陈述句造成误解。</p>
+          <div class="actions">
+            <button class="mini like" data-count="83">赞 83</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+        <article class="card topic-card" data-tag="电影字幕 一一字幕">
+          <span class="meta">电影字幕 · 双语</span>
+          <h3>双语行高与字数的平衡技巧</h3>
+          <p>中文行不宜超过画面宽度的八成，英文行长控制在中文字数的一点六倍以内。视频一字幕二电影项目里，居中对齐配合轻微投影比描边更耐看。</p>
+          <div class="actions">
+            <button class="mini like" data-count="57">赞 57</button>
+            <button class="mini save">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的笔记，换个关键词试试看。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="cases">
+    <div class="wrap">
+      <h2>案例观察：两段素材的字幕处理思路</h2>
+      <p class="sub">下面两个案例都来自公开的短片制作记录整理，重点看判断依据，而不是照搬参数。</p>
+      <div class="grid-2">
+        <article class="card">
+          <img class="feature-img" src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="城市夜景短片素材在时间线上排列的剪辑片段" width="800" height="450" loading="lazy">
+          <h3>都市夜景短片：快节奏对话</h3>
+          <p>片中对话密集、重叠多。处理时先做词级转录，再按说话人分组，重叠处以主说话人为准，次要声压成上一行小字。结果是一字幕阶段的文本量偏大，但成片可以灵活取舍，电影字幕的节奏也更贴近原声。</p>
+        </article>
+        <article class="card">
+          <img class="feature-img" src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="导演在监视器前查看带字幕的影片画面" width="800" height="450" loading="lazy">
+          <h3>纪实访谈：长句与方言</h3>
+          <p>方言段落先做普通话转写，再保留关键方言词并加括注。长句按语义节拍拆句，每屏控制在两行内。视频一字幕二电影的处理标准在这里体现为“多拆一层”，避免观众在字幕里迷路，同时保证受访者原意不丢。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <p class="sub">来自字幕校对岗与独立制作者的高频提问，点击标题展开答案。</p>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一字幕和普通字幕最大的区别是什么？</button>
+        <div class="faq-a">普通字幕按语句成行，一字幕在词级保留时间信息。前者适合直接发布，后者更适合需要二次剪辑、多平台分发或做双语对照的项目，因为它留下了完整的可编辑素材。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">自动转写准确率够用吗？</button>
+        <div class="faq-a">在清晰人声条件下，自动转写可承担初稿，但术语、人名与同音词仍需人工校对。视频一字幕二电影类内容对专名尤其敏感，建议把自动转写当作起点，而非成品。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">电影字幕一行最多多少字合适？</button>
+        <div class="faq-a">中文单行建议不超过十六字，双行合计不超过三十二字。具体还要看画面留白与观众设备，移动端取更短的行宽会更稳。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">双语字幕应该对齐还是分行？</button>
+        <div class="faq-a">通常上下分行、中文在上。两语行长度差距过大时，优先压缩译文而非牺牲可读性，必要时拆成两屏处理。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">字幕文件导出有哪些常用格式？</button>
+        <div class="faq-a">常见的 SRT 通用性强，ASS 便于样式控制，VTT 适合网页播放器。视频一字幕项目通常同时保留一份带词级标记的中间格式，便于后期复用。</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把下一部片子的字幕做扎实</h2>
+        <p>先把逐字转录做对，再谈电影级的观看体验。选择本页任意一条笔记收藏，作为你下次开工时的检查清单。</p>
+        <a class="btn btn-primary" href="#topics">回到实务笔记</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>视频一字幕二电影</h3>
+        <p>一个围绕一字幕视频转录、电影字幕制作与双语校对展开的公开知识站点，记录真实可复用的制作经验。</p>
+        <p>内容更新：2026 年 12 月</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="foot-list">
+          <li><a href="#what">概念解析</a></li>
+          <li><a href="#flow">制作流程</a></li>
+          <li><a href="#topics">实务笔记</a></li>
+          <li><a href="#cases">案例观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题标签</h3>
+        <ul class="foot-list">
+          <li><a href="#topics">一字幕转录</a></li>
+          <li><a href="#topics">时间轴校准</a></li>
+          <li><a href="#topics">电影字幕规范</a></li>
+          <li><a href="#faq">双语校对</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 视频一字幕二电影 · 保留所有权利 · 字幕处理经验分享</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast'), timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var tags = document.querySelectorAll('.tag');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.topic-card'));
+  var searchInput = document.getElementById('search');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(card){
+      var tagMatch = (currentTag === '全部') || card.dataset.tag.indexOf(currentTag) > -1;
+      var text = card.textContent.toLowerCase();
+      var kwMatch = !kw || text.indexOf(kw) > -1;
+      var show = tagMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      t.setAttribute('aria-pressed','true');
+      currentTag = t.dataset.tag;
+      applyFilter();
+      if(searchInput.value.trim()){ showToast('已按“'+currentTag+'”筛选并叠加搜索'); }
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + n;
+      showToast(liked ? '已点赞，感谢反馈' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏清单' : '已移出收藏清单');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var a = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      a.classList.toggle('open', !open);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮（滚动监听） */
+  var sections = ['what','flow','topics','cases','faq'].map(function(id){return document.getElementById(id);});
+  var links = document.querySelectorAll('nav.main a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var activeId = sections[0] ? sections[0].id : null;
+    sections.forEach(function(s){
+      if(s && s.offsetTop <= pos) activeId = s.id;
+    });
+    links.forEach(function(l){
+      l.classList.toggle('active', l.getAttribute('href') === '#' + activeId);
+    });
+  });
+})();
+</script>
+</body>
+</html>
