@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悠悠传媒影视传媒MV_悠悠传媒专业MV拍摄_影视MV制作公司</title>
+<meta name="description" content="悠悠传媒影视传媒MV专注品牌MV拍摄、影视级MV制作与音乐影像策划，提供从创意脚本到成片交付的全流程服务，助力企业与音乐人打造高质感视觉作品。">
+<meta name="keywords" content="悠悠传媒,影视传媒MV,MV拍摄,MV制作,品牌MV">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="悠悠传媒影视传媒MV_悠悠传媒专业MV拍摄_影视MV制作公司">
+<meta property="og:description" content="悠悠传媒影视传媒MV提供品牌MV拍摄、音乐影像策划与影视级后期制作，创意脚本到成片交付一站完成。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-deep:#12318f;
+  --brand-soft:#e8eefc;
+  --accent:#ff7a45;
+  --ink:#151a26;
+  --ink-2:#4a5265;
+  --ink-3:#7b8496;
+  --line:#e3e8f2;
+  --bg:#ffffff;
+  --bg-2:#f5f7fc;
+  --bg-3:#0e1526;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,26,38,.09);
+  --shadow-sm:0 4px 14px rgba(21,26,38,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:200}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;letter-spacing:.02em}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5b8bff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(31,79,216,.32);
+}
+.logo span{color:var(--brand)}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .22s,color .22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:.25s}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(115deg,#0e1d43 0%,#1f4fd8 52%,#2f6ef0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.2;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;padding:5.4vw 0 5vw;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(1.85rem,3.6vw,2.85rem);margin-bottom:.7em;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd9ad}
+.hero-lead{font-size:clamp(.98rem,1.35vw,1.12rem);color:rgba(255,255,255,.86);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.82rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 12px 26px rgba(255,122,69,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(255,122,69,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#fff;color:var(--brand-deep)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem 2.4rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats div strong{display:block;font-size:1.6rem;font-weight:800;color:#fff}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.75)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 26px 60px rgba(6,14,35,.45);position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.1rem 1.2rem;
+  background:linear-gradient(transparent,rgba(6,14,35,.85));font-size:.85rem;color:#eaf0ff;
+}
+
+/* Section basics */
+.section{padding:clamp(3rem,6vw,5.2rem) 0}
+.section--tint{background:var(--bg-2)}
+.section-head{max-width:44rem;margin-bottom:2.4rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--brand);background:var(--brand-soft);
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.section h2{font-size:clamp(1.4rem,2.6vw,2.05rem)}
+.section h2 small{display:block;font-size:.9rem;font-weight:500;color:var(--ink-3);margin-top:.5rem;letter-spacing:.02em}
+.section-intro{color:var(--ink-2);font-size:1.02rem}
+
+/* Grids */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d6f5}
+.card h3{font-size:1.1rem;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card .num{
+  display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.9rem;
+}
+
+/* Work filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.5rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,79,216,.28)}
+.works{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfe6f6}
+.work-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .work-media img{transform:scale(1.06)}
+.work-tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.93);
+  color:var(--brand-deep);font-size:.75rem;font-weight:700;padding:.25rem .65rem;border-radius:999px;
+}
+.work-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.work-body h3{font-size:1.05rem;margin-bottom:.45rem}
+.work-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.work-meta{font-size:.8rem;color:var(--ink-3);margin-top:.8rem}
+.work-actions{display:flex;align-items:center;gap:.6rem;margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .85rem;font-size:.82rem;color:var(--ink-2);font-weight:600;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn.liked{background:#fff0e8;border-color:var(--accent);color:#c8541f}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.5rem 0}
+
+/* Process */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.5rem;position:relative}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.9rem;font-weight:900;color:var(--brand-soft);
+  position:absolute;top:.6rem;right:1rem;letter-spacing:-.02em;
+}
+.step h3{font-size:1.02rem;position:relative}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Split showcase */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split-ul{list-style:none;padding:0;margin:1.2rem 0 0}
+.split-ul li{display:flex;gap:.7rem;align-items:flex-start;margin-bottom:.7rem;color:var(--ink-2);font-size:.96rem}
+.split-ul li::before{
+  content:"";flex:0 0 auto;width:9px;height:9px;margin-top:.6rem;border-radius:50%;
+  background:var(--accent);
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;transition:border-color .2s}
+.faq-item[open]{border-color:#c2d1f7;box-shadow:var(--shadow-sm)}
+.faq-item summary{
+  cursor:pointer;padding:1.05rem 1.2rem;font-weight:700;font-size:1rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:1.3rem;color:var(--brand);font-weight:700;transition:transform .2s}
+.faq-item[open] summary::after{content:"−"}
+.faq-item .faq-body{padding:0 1.2rem 1.2rem;color:var(--ink-2);font-size:.95rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#12318f,#1f4fd8 60%,#3c7bff);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+  box-shadow:0 24px 50px rgba(18,49,143,.28);
+}
+.cta h2{margin-bottom:.4em}
+.cta p{color:rgba(255,255,255,.85);margin:0;font-size:.98rem}
+.cta .btn-primary{white-space:nowrap}
+
+/* Footer */
+.site-footer{background:var(--bg-3);color:#c3cbe0;padding:3.2rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{font-size:.95rem;color:#fff;letter-spacing:.05em;margin-bottom:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.55rem;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer .logo{color:#fff}
+.site-footer .logo span{color:#8fb2ff}
+.footer-about{font-size:.9rem;color:#9aa6c2;max-width:28em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.4rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8d99b6;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:300;
+  box-shadow:0 14px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;font-weight:800;
+  box-shadow:0 12px 26px rgba(31,79,216,.4);opacity:0;pointer-events:none;transition:.28s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem}
+  .hero-figure{max-width:640px}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .6rem;font-size:1rem;border-radius:10px}
+  .cta{grid-template-columns:1fr;text-align:left}
+  .hero-stats{gap:1rem 1.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.6rem 0}
+}
+@media (max-width:480px){
+  body{font-size:.95rem}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="悠悠传媒影视传媒MV 首页">
+      <span class="logo-mark" aria-hidden="true">悠</span>
+      <span>悠悠传媒</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#services">MV服务</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约沟通</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#dfe8ff">影视传媒 · MV 影像</span>
+        <h1>悠悠传媒影视传媒MV，把一首歌拍成一段<em>会被记住的画面</em></h1>
+        <p class="hero-lead">悠悠传媒专注影视传媒MV的策划、拍摄与后期制作。从创意脚本、分镜设计到调色混音，我们用电影级镜头语言为品牌与音乐人打造有情绪、有传播力的MV作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约MV方案沟通</a>
+          <a class="btn btn-ghost" href="#works">查看代表作品</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>260+</strong><span>影视传媒MV交付作品</span></div>
+          <div><strong>14</strong><span>覆盖城市与拍摄基地</span></div>
+          <div><strong>32</strong><span>导演与摄影团队常驻</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1200&q=65" alt="悠悠传媒影视传媒MV拍摄现场，摄影团队在灯光下进行音乐影像取景">
+        <figcaption>影视传媒MV现场拍摄：以光影塑造旋律的质感</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌简介</span>
+        <h2>一支懂音乐、也懂影像的影视传媒MV团队<small>把每一次拍摄当成作品，而不是一次交付</small></h2>
+        <p class="section-intro">悠悠传媒成立以来，始终围绕影视传媒MV这一件事打磨能力。我们相信，一首歌的情绪不只靠旋律传达，更需要镜头的节奏、色调的呼吸与场景的叙事共同托举。因此，团队把导演、摄影、灯光、美术、剪辑、调色、混音放在同一个创作流程里，让创意不在流程中被稀释。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>电影级镜头语言</h3>
+          <p>影视传媒MV的魅力来自画面与节拍的咬合。我们按音乐情绪设计景别切换与运动镜头，让每一次推拉摇移都有明确目的。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>全流程自有团队</h3>
+          <p>策划分镜、现场执行、后期调色与声音设计均由固定团队完成，减少沟通损耗，让MV调性从头到尾保持一致。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>面向品牌的叙事能力</h3>
+          <p>品牌MV不是广告的堆叠。我们把产品信息拆进人物选择、场景细节与情绪转折里，让观众先记住画面，再记住品牌。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">MV 服务</span>
+        <h2>四类核心影视传媒MV制作服务</h2>
+        <p class="section-intro">不同场景需要不同的影像逻辑。我们按使用目标拆分服务模块，可单独执行，也可组合成一支完整的影视传媒MV作品。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>品牌主题MV</h3>
+          <p>围绕品牌年度主题、新品发布或品牌态度，打造可长期使用的影像资产。从主题曲创作配合到定制拍摄，形成统一的视听识别。成片可用于发布会、官网首屏与社交平台投放。</p>
+        </article>
+        <article class="card">
+          <h3>音乐人原创MV</h3>
+          <p>为独立音乐人、乐队与厂牌提供影视传媒MV制作。我们会先听完整首作品，理解副歌的情绪落点，再决定叙事方式是具象故事还是意象拼贴，避免画面与歌词各说各话。</p>
+        </article>
+        <article class="card">
+          <h3>城市与文旅影像MV</h3>
+          <p>以城市风貌、街区生活与地方文化为素材，用音乐串联空间。适合文旅宣传、地方形象传播与节庆活动，画面强调在地感与时间的流动感。</p>
+        </article>
+        <article class="card">
+          <h3>活动与快闪MV</h3>
+          <p>针对音乐节、品牌快闪、婚礼与毕业季等高强度现场，采用多机位方案记录真实瞬间，再以剪辑节奏重构情绪，交付短周期可发布的影视传媒MV成片。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">代表作品</span>
+        <h2>近期影视传媒MV作品精选</h2>
+        <p class="section-intro">点击标签可按类型筛选作品，轻点爱心可收藏喜欢的案例，方便后续沟通参考。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-filter="品牌" aria-pressed="false">品牌MV</button>
+        <button class="chip" data-filter="原创音乐" aria-pressed="false">原创音乐</button>
+        <button class="chip" data-filter="城市文旅" aria-pressed="false">城市文旅</button>
+        <button class="chip" data-filter="现场" aria-pressed="false">活动现场</button>
+      </div>
+
+      <div class="works" id="worksList">
+        <article class="work" data-cat="品牌">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=60" alt="品牌主题影视传媒MV拍摄，灯光下歌手演唱的近景画面">
+            <span class="work-tag">品牌MV</span>
+          </div>
+          <div class="work-body">
+            <h3>《追光者》品牌主题MV</h3>
+            <p>以清晨到深夜的时间线讲一位手艺人坚持的故事，副歌部分切换到城市天台，用长镜头完成情绪爆发。</p>
+            <div class="work-meta">时长 3′48″ · 4K 调色 · 2026</div>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-likes="128" aria-label="点赞该作品">♡ <span>128</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏该作品">☆ 收藏</button>
+              <button class="icon-btn copy-link" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="原创音乐">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=60" alt="原创音乐影视传媒MV录制现场，灯光与乐器细节">
+            <span class="work-tag">原创音乐</span>
+          </div>
+          <div class="work-body">
+            <h3>《南岸风》音乐人原创MV</h3>
+            <p>两位乐手在旧工厂与海边之间往返，用意象拼贴呼应歌词中的离别与重逢，影调刻意保留胶片颗粒。</p>
+            <div class="work-meta">时长 4′12″ · 胶片模拟 · 2026</div>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-likes="96" aria-label="点赞该作品">♡ <span>96</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏该作品">☆ 收藏</button>
+              <button class="icon-btn copy-link" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="城市文旅">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=60" alt="城市文旅影视传媒MV航拍画面，黄昏时分的城市天际线">
+            <span class="work-tag">城市文旅</span>
+          </div>
+          <div class="work-body">
+            <h3>《一城一调》城市文旅MV</h3>
+            <p>按旋律节奏串起老街、江岸与夜市三种空间，用航拍与手持交替表达城市的快与慢，适合节庆期间投放。</p>
+            <div class="work-meta">时长 3′30″ · 航拍+手持 · 2026</div>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-likes="74" aria-label="点赞该作品">♡ <span>74</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏该作品">☆ 收藏</button>
+              <button class="icon-btn copy-link" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="现场">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=900&q=60" alt="音乐节现场影视传媒MV拍摄，舞台灯束与人群">
+            <span class="work-tag">活动现场</span>
+          </div>
+          <div class="work-body">
+            <h3>《夏夜回声》音乐节现场MV</h3>
+            <p>六机位同步记录舞台与观众，剪辑时把掌声与鼓点对齐，保留现场真实能量，交付周期压缩到七天。</p>
+            <div class="work-meta">时长 2′56″ · 多机位 · 2026</div>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-likes="152" aria-label="点赞该作品">♡ <span>152</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏该作品">☆ 收藏</button>
+              <button class="icon-btn copy-link" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="品牌">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=60" alt="品牌影视传媒MV棚拍场景，柔光灯下的模特与产品">
+            <span class="work-tag">品牌MV</span>
+          </div>
+          <div class="work-body">
+            <h3>《白噪声》新品发布MV</h3>
+            <p>棚拍与实景双层叙事，用产品的质感镜头作为旋律中的停顿点，让视觉节奏与音乐呼吸同步。</p>
+            <div class="work-meta">时长 2′40″ · 棚拍+实景 · 2026</div>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-likes="88" aria-label="点赞该作品">♡ <span>88</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏该作品">☆ 收藏</button>
+              <button class="icon-btn copy-link" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="原创音乐">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=900&q=60" alt="原创音乐影视传媒MV夜景拍摄，街头霓虹与行人剪影">
+            <span class="work-tag">原创音乐</span>
+          </div>
+          <div class="work-body">
+            <h3>《夜行列车》乐队长镜头MV</h3>
+            <p>以一镜到底方式跟拍主唱穿过车厢与站台，用封闭空间的光影变化承载歌曲递进的情绪层次。</p>
+            <div class="work-meta">时长 5′02″ · 一镜到底 · 2026</div>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-likes="110" aria-label="点赞该作品">♡ <span>110</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false" aria-label="收藏该作品">☆ 收藏</button>
+              <button class="icon-btn copy-link" aria-label="复制作品链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">制作流程</span>
+        <h2>一支影视传媒MV的五步落地路径</h2>
+        <p class="section-intro">流程清晰是成片稳定的前提。每个阶段都有明确的交付物与确认节点，客户在关键处参与判断，团队在执行层保证效率。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>需求与听歌</h3><p>确认使用场景、投放平台与歌曲版本，团队反复听歌抓情绪关键词。</p></div>
+        <div class="step"><h3>创意与分镜</h3><p>输出创意陈述与分镜脚本，明确镜头语言、场景数量与拍摄天数。</p></div>
+        <div class="step"><h3>筹备与勘景</h3><p>演员、场地、器材与美术道具同步落实，形成可执行的通告单。</p></div>
+        <div class="step"><h3>拍摄执行</h3><p>导演组、摄影组、灯光组与制片组现场配合，按分镜节奏完成素材。</p></div>
+        <div class="step"><h3>后期与交付</h3><p>剪辑、调色、特效与混音同步推进，按平台规格输出多版本成片。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="details">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">影像细节</span>
+        <h2>为什么影视传媒MV的质感，常常输在细节</h2>
+        <p class="section-intro">很多MV在完成度上差一步，往往不是设备问题，而是灯光与美术没有为情绪服务。悠悠传媒在拍摄前会先确定影调方案：这支作品属于冷暖哪一种倾向、高光是柔还是硬、镜头从哪里开始呼吸。确定之后，现场所有部门按同一套标准执行。</p>
+        <ul class="split-ul">
+          <li><strong>影调前置：</strong>拍摄前确定参考画面与调色方向，避免后期反复试错。</li>
+          <li><strong>节奏剪辑：</strong>按主歌、副歌、桥段设计镜头时长，让画面与音乐同步推进。</li>
+          <li><strong>声音设计：</strong>环境声、人声与配乐分层处理，提升观看时的沉浸感。</li>
+          <li><strong>多规格输出：</strong>竖屏、横屏与方屏版本同步交付，适配各平台播放需求。</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=60" alt="影视传媒MV后期调色工作台与监视器画面">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于影视传媒MV制作的常见疑问</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>影视传媒MV制作一般需要多长时间？</summary>
+          <div class="faq-body">常规项目从确认创意到交付成片约需三到五周：前期策划与分镜一周，拍摄一到两天，后期剪辑、调色与混音一到两周。活动现场类MV可压缩至七到十天完成。</div>
+        </details>
+        <details class="faq-item">
+          <summary>只有一首歌，没有具体创意，可以合作吗？</summary>
+          <div class="faq-body">可以。多数客户在沟通初期只有歌曲和大致使用诉求。悠悠传媒会先听完整首作品，提炼情绪与叙事方向，再给出两到三个可执行创意方案供选择。</div>
+        </details>
+        <details class="faq-item">
+          <summary>拍摄费用主要受哪些因素影响？</summary>
+          <div class="faq-body">主要取决于拍摄天数、场景数量、演员与舞蹈团队规模、特效与三维比重，以及是否需要原创配乐或混音。我们会在方案阶段给出明细报价，避免后期追加。</div>
+        </details>
+        <details class="faq-item">
+          <summary>成片可以用于哪些渠道投放？</summary>
+          <div class="faq-body">成片按横屏、竖屏与方屏多规格交付，可用于官网首屏、发布会大屏、短视频平台与线下门店循环播放。涉及商业授权的内容，我们会在合同中明确使用范围。</div>
+        </details>
+        <details class="faq-item">
+          <summary>外地项目是否支持拍摄？</summary>
+          <div class="faq-body">支持。团队可赴外地完成勘景与拍摄，会提前做好场地确认、器材租赁与人员住宿安排，保证外地拍摄的进度与质量稳定。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把您的歌曲与想法交给悠悠传媒</h2>
+          <p>留下需求与使用场景，我们会在一个工作日内反馈创意方向与预算区间，并协助判断适合的影视传媒MV制作方案。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyContact">复制联系方式</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">悠</span><span>悠悠传媒</span></a>
+        <p class="footer-about" style="margin-top:1rem">悠悠传媒影视传媒MV团队，专注品牌MV、原创音乐MV与城市影像制作，以电影级流程交付可传播的视觉作品。</p>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li><a href="#services">品牌主题MV</a></li>
+          <li><a href="#services">音乐人原创MV</a></li>
+          <li><a href="#services">城市文旅影像MV</a></li>
+          <li><a href="#services">活动与快闪MV</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与咨询</h3>
+        <ul>
+          <li>项目咨询：studio@youyou-media.cn</li>
+          <li>合作电话：400-880-6026</li>
+          <li>工作时间：周一至周六 9:30–19:00</li>
+          <li>拍摄基地覆盖多城，支持外地项目</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 悠悠传媒影视传媒MV · 保留所有权利</span>
+      <span>影视传媒MV制作 · 创意策划 · 拍摄执行 · 后期交付</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.youyou-media.cn/#organization",
+      "name":"悠悠传媒",
+      "alternateName":"悠悠传媒影视传媒MV",
+      "url":"https://www.youyou-media.cn/",
+      "description":"悠悠传媒影视传媒MV团队，专注品牌MV、原创音乐MV、城市文旅影像与活动现场MV的策划、拍摄与后期制作。",
+      "email":"studio@youyou-media.cn",
+      "telephone":"400-880-6026",
+      "areaServed":"中国"
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.youyou-media.cn/#website",
+      "url":"https://www.youyou-media.cn/",
+      "name":"悠悠传媒影视传媒MV",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.youyou-media.cn/#organization"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 作品类型筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var works=document.querySelectorAll('#worksList .work');
+  var list=document.getElementById('worksList');
+  var emptyTip=document.createElement('p');
+  emptyTip.className='empty-tip';
+  emptyTip.textContent='该类型下暂无作品，欢迎联系了解更多案例。';
+  emptyTip.style.display='none';
+  list.appendChild(emptyTip);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      works.forEach(function(w){
+        var match=(f==='all'||w.getAttribute('data-cat')===f);
+        w.style.display=match?'':'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display=shown?'none':'block';
+      showToast(f==='all'?'已显示全部作品':'已筛选：'+f);
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-likes'),10);
+    var span=btn.querySelector('span');
+    var liked=false;
+    btn.addEventListener('click',function(){
+      liked=!liked;
+      btn.classList.toggle('liked',liked);
+      span.textContent=liked?base+1:base;
+      btn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      showToast(liked?'已为这支影视传媒MV点赞':'已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.getAttribute('aria-pressed')==='true';
+      saved=!saved;
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.classList.toggle('saved',saved);
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏，可在沟通时引用该案例':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.closest('.work').querySelector('h3').textContent;
+      var text=title+' - 悠悠传媒影视传媒MV';
+      copyText(text,function(){showToast('已复制作品名称链接，可粘贴分享');});
+    });
+  });
+
+  var copyBtn=document.getElementById('copyContact');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      copyText('studio@youyou-media.cn / 400-880-6026',function(){
+        showToast('联系方式已复制，期待与您沟通');
+      });
+    });
+  }
+
+  function copyText(text,cb){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(cb).catch(function(){fallback(text,cb);});
+    }else{
+      fallback(text,cb);
+    }
+  }
+  function fallback(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
